@@ -2,7 +2,7 @@
 
 Welcome, and thank you for your interest in the SIMATIC AX Community
 
-There are many ways in which you can contribute, beyond writing code. The goal of this document is to provide an overview of how you can get involved.
+There are many ways in which you can contribute, beyond writing code. The goal of this document is to provide an overview of how you can get involved
 
 ## Table of contents
 
