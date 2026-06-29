@@ -1,7 +1,7 @@
 # Performance Programming Guidelines
 
 This repository serves to provide programming guidelines for users of SIMATIC AX.
-It's primary goal is to address programming related suggestions that impact the runtime performance.
+Its primary goal is to address programming related suggestions that impact the runtime performance.
 
 See the [Overview](./docs/01_Introduction.md) to find the different recommendations.
 
@@ -16,4 +16,4 @@ Furthermore, suggestions for other potential targets of SIMATIC AX (e. g. SINUME
 The [CONTRIBUTING.md](CONTRIBUTING.md) explains how to create an issue in relation to the SIMATIC AX programming guidelines.
 Feedback or requirements regarding SIMATIC AX are out of scope of the programming guidelines.
 
-The programming guidelines are not meant as as substitute for the official documentation and learnings and therefore do not explain basic technial aspects.
+The programming guidelines are not meant as a substitute for the official documentation and learnings and therefore do not explain basic technical aspects.

@@ -2,7 +2,7 @@
 
 It is recommended to order `IF`/`ELSIF` statements by decreasing likelihood.
 The condition with the highest expectation of being `TRUE` should be placed at the top.
-Ordering the conditions in this way reduces the amount of occurences where less likley conditions need to be check, thereby improving the runtime performance.
+Ordering the conditions in this way reduces the amount of occurences where less likely conditions need to be checked, thereby improving the runtime performance.
 
 ## Example
 
