@@ -19,7 +19,7 @@ There are many ways in which you can contribute, beyond writing code. The goal o
 
 ## Thank You
 
-Your contributions to this open source project - large or small - let´s us create better automation solutions - together! Thank you for being an essential part of this journey.
+Your contributions to this open source project - large or small - let us create better automation solutions - together! Thank you for being an essential part of this journey.
 
 ## Types of contributions
 
@@ -91,6 +91,6 @@ Once all clearings are successful, our admins will create the repository within 
 
 ### Siemens employees
 
-In case you are a Siemens employee who likes to propose a new repository for the GitHub community, please the [Siemens contribution process](https://code.siemens.com) for a set of follow along instructions.
+In case you are a Siemens employee who likes to propose a new repository for the GitHub community, please see the [Siemens contribution process](https://code.siemens.com) for a set of follow along instructions.
 
 > For all inquiries, please get in touch via our [Admin Team](https://github.com/orgs/simatic-ax/teams/toa-teamofaxion).

@@ -1,8 +1,7 @@
-# Recommendation R006: Passing arrays as formal parameters
+# Recommendation R006: Prefer fixed-length array as formal parameter rather than variable-length array
 
-If an array needs to be passed as a formal parameter, there is an performance impact with regard to the _size specification_ of the array.
-The concrete size and limits of an array of unspecified size (`ARRAY[*]`) need to be evaluated with the system functions `UPPER_BOUND` and `LOWER_BOUND`.
-This creates additional computational demand. Therefore, arrays of specified size (e. g. `ARRAY[0..63]`) are the more performant solution.
+If an array needs to be passed as a formal parameter, there is a performance impact with regard to the _length specification_ of the array.
+Accessing an element of a variable-length array (`ARRAY[*]`) creates additional computational demand compared to the same operation with a fixed length array (e. g. `ARRAY[0..63]`).
 
 ## Note
 

@@ -15,8 +15,8 @@ VAR
     x8, x9, x10, x11, x12, x13, x14, x15 : BOOL;
     x16, x17, x18, x19, x20, x21, x22, x23 : BOOL;
     x24, x25, x26, x27, x28, x29, x30, x31 : BOOL;
-END_VAR 
-tempData := data^;  
+END_VAR
+tempData := data^;
 x0 := tempData.%X0;
 x1 := tempData.%X1;
 x2 := tempData.%X2;
@@ -30,7 +30,7 @@ x5 := tempData.%X5;
 
 ## Note
 
-Temporary variables cannot be monitored or modified with the SIMATIC AX online tools.
+Temporary variables cannot be monitored or modified with the SIMATIC AX online tools. Their values can be watched during debugging through log points.
 
 Temporary variables are initialized by the system in every call, therefore big data structures consume more performance than static variables.
 
